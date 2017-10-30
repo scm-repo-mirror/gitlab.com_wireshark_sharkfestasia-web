@@ -44,7 +44,7 @@
 <div class="container speakapp">
 	<div class="col-lg-9 col-centered">
 	 				<div class="post-header" style="">
-	                    <h2 class="post-title">SharkFest'18 Asia Speaker Page</h2>
+	                    <h2 class="post-title">SharkFest'18 ASIA Speaker Page</h2>
 	                    <div class="post-meta">
 	                        
 	                        
@@ -53,12 +53,12 @@
 	                <div class="post-body">
 	                    <div class="post-excerpt">
 
-	                        <p>We look forward to welcoming you to <strong>SharkFest'18 Asia</strong> as a speaker. Please complete the form below to indicate your interest and proposed presentation subject matter.</p>
+	                        <p>We look forward to welcoming you to <strong>SharkFest'18 ASIA</strong> as a speaker. Please complete the form below to indicate your interest and proposed presentation subject matter.</p>
 
 	                        <h2 class="post-title2"><strong>Submission Guidelines</strong></h2>
 	                        <ol id="speakerList">             
 	                            <li>Presentations and workshops accepted for this conference are Wireshark-centric, of an educational nature, and include content that is Wireshark-specific.</li>
-	                            <li>Speakers are encouraged to submit sessions matching their expertise and the list of polled attendee preferences.</li>
+	                            <li>Speakers are encouraged to submit sessions matching their expertise.</li>
 	                            <li>Presentations may be in lecture-only format, lab-based format, interactive audience format, panel format or any format that meets your presentation preferences and fits within an allotted presentation time frame.</li>
 	                            <li>Lecture-based presentations are expected to be approximately 75 minutes long (including 15 minutes of Q&A).  Sessions can be extended to cover back-to-back time slots to accommodate the speaker and ensure that the entire content of a presentation is delivered in an unhurried and complete manner.</li>
 	                            <li> Lab-based presentations can range from one session length to a full-day time frame as needed.</li>
