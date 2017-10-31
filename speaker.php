@@ -10,7 +10,7 @@ if(isset($_POST['email'])) {
  
     $email_to = "spampinatodesign@gmail.com, sharkfest@riverbed.com, laura@chappellu.com";
  
-    $email_subject = "SharkFest'18 Asia Speaker Form Submission";
+    $email_subject = "SharkFest'18 ASIA Speaker Form Submission";
  
      
  
@@ -32,7 +32,7 @@ if(isset($_POST['email'])) {
  
     }
  
-     
+
  
     // validation expected data exists
  
@@ -81,47 +81,47 @@ if(isset($_POST['email'])) {
  
     }
  
-     
+
  
-    $fName = $_POST['fName']; // required
+    $fName =  ($_POST['fName']); // required
  
-    $lName = $_POST['lName']; // required
+    $lName =  ($_POST['lName']); // required
  
-    $email = $_POST['email']; // required
+    $email =  ($_POST['email']); // required
  
-    $cell = $_POST['cell']; // required
+    $cell =  ($_POST['cell']); // required
  
-    $company = $_POST['company']; // required
+    $company =  ($_POST['company']); // required
 
-    $title = $_POST['title']; // required
+    $title =  ($_POST['title']); // required
 
-    $address = $_POST['address']; // required
+    $address =  ($_POST['address']); // required
 
-    $address2 = $_POST['address2']; // not required
+    $address2 =  ($_POST['address2']); // not required
 
-    $city = $_POST['city']; // required
+    $city =  ($_POST['city']); // required
 
-    $state = $_POST['state']; // required
+    $state =  ($_POST['state']); // required
 
-    $zip = $_POST['zip']; // required
+    $zip =  ($_POST['zip']); // required
 
-    $shirt = $_POST['shirt']; // required
+    $shirt =  ($_POST['shirt']); // required
 
     
 
-    $bio = $_POST['bio']; // required
+    $bio =  ($_POST['bio']); // required
 
-    $preTitle = $_POST['preTitle']; // required
+    $preTitle =  ($_POST['preTitle']); // required
 
-    $subTitle = $_POST['subTitle']; // not required
+    $subTitle =  ($_POST['subTitle']); // not required
 
-    $format = $_POST['format']; // required
+    $format =  ($_POST['format']); // required
 
-    $abstract = $_POST['abstract']; // required
+    $abstract =  ($_POST['abstract']); // required
 
-    $audience = $_POST['audience']; // required
+    $audience =  ($_POST['audience']); // required
 
-    $additional = $_POST['additional']; // not required
+    $additional =  ($_POST['additional']); // not required
  
      
  
@@ -129,25 +129,7 @@ if(isset($_POST['email'])) {
  
     $email_exp = '/^[A-Za-z0-9._%-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,4}$/';
  
-  if(!preg_match($email_exp,$email)) {
- 
-    $error_message .= 'The Email Address you entered does not appear to be valid.<br />';
- 
-  }
- 
-    $string_exp = "/^[A-Za-z .'-]+$/";
- 
-  if(!preg_match($string_exp,$fName)) {
- 
-    $error_message .= 'The First Name you entered does not appear to be valid.<br />';
- 
-  }
- 
-  if(!preg_match($string_exp,$lName)) {
- 
-    $error_message .= 'The Last Name you entered does not appear to be valid.<br />';
- 
-  }
+  
 
     $string_exp = "/^[A-Za-z0-9._%-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,4}$/";
   
@@ -246,7 +228,8 @@ if(isset($_POST['email'])) {
       return str_replace($bad,"",$string);
  
     }
- 
+
+
      
  
     $email_message .= "First Name: ".clean_string($fName)."\n";
@@ -313,21 +296,27 @@ $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
  
 <!-- include your own success html here -->
  
+ 
+ <!DOCTYPE html>
+<html class="full" lang="en">
+<!-- Make sure the <html> tag is set to the .full CSS class. Change the background image in the full.css file. -->
+
 <head>
 
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>SharkFest™ Europe</title>
+    <title>SharkFest™</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
     <link href="css/full.css" rel="stylesheet">
+
     <!-- Oswald Font -->
     <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,700" rel="stylesheet">
 
@@ -340,10 +329,8 @@ $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
         <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
-    <link rel='shortcut icon' href='/img/favicon.ico' type='image/x-icon'/ >
-</head> 
- 
-    <!-- /HEADER -->
+    <link rel='shortcut icon' href='img/favicon.ico' type='image/x-icon'/ >
+</head>    <!-- /HEADER -->
 
     <!-- Content area -->
     <div class="content-area">
@@ -406,8 +393,23 @@ $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
  
  
 <?php
- 
 }
- 
+require 'connection.php';
+
+error_reporting(E_ALL); ini_set('display_errors', 1);
+
+$conn    = Connect();
+
+
+$query   = "INSERT into tb_cform (fName, lName, email, cell, company, title, address, address2, city, state, zip, shirt, bio, preTitle, subTitle, format, abstract, audience, additional) VALUES ('" . $fName . "', '" . $lName . "', '" . $email . "', '" . $cell . "', '" . $company . "', '" . $title . "', '" . $address . "', '" . $address2 . "', '" . $city . "', '" . $state . "', '" . $zip . "', '" . $shirt . "', '" . $bio . "', '" . $preTitle . "', '" . $subTitle . "', '" . $format . "', '" . $abstract . "', '" . $audience . "', '" . $additional . "')";
+
+var_dump($query);
+
+
+$success = $conn->query($query);
+        if (!$success) {
+            die("Couldn't enter data: ".$conn->error);}
+    $conn->close();
+
 include $_SERVER['DOCUMENT_ROOT']."/footer-absolute.php";
 ?>
