@@ -44,7 +44,7 @@
 // Please see https://bitbucket.org/phpliteadmin/public/wiki/Configuration for more details
 
 //password to gain access
-$password = 'admin';
+$password = 'Att1cuss@Att1cuss@';
 
 //directory relative to this file to search for databases (if false, manually list databases in the $databases variable)
 $directory = '.';
@@ -57,7 +57,7 @@ $subdirectories = false;
 $databases = array(
 	array(
 		'path'=> '',
-		'name'=> 'sf18us-speakers.db'
+		'name'=> 'sf18asia-speakers.db'
 	),
 	array(
 		'path'=> 'database2.sqlite',
