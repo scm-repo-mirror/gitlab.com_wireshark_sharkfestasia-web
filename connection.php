@@ -2,10 +2,10 @@
 
 function Connect()
 {
- $dbhost = "localhost:8889";
- $dbuser = "angelo";
- $dbpass = "angelo";
- $dbname = "sf18us_speakers";
+ $dbhost = "localhost";
+ $dbuser = "";
+ $dbpass = "Att1cuss@Att1cuss@";
+ $dbname = "sf18us-speakers";
 
  $conn = new mysqli($dbhost, $dbuser, $dbpass, $dbname) or die($conn->connect_error);
 
