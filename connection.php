@@ -3,7 +3,7 @@
 function Connect()
 {
  $dbhost = "localhost";
- $dbuser = "";
+ $dbuser = "admin";
  $dbpass = "Att1cuss@Att1cuss@";
  $dbname = "sf18us-speakers";
 
