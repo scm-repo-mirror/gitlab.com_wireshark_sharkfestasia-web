@@ -10,10 +10,10 @@
 // Please see https://bitbucket.org/phpliteadmin/public/wiki/Configuration for more details
 
 //password to gain access
-$password = 'admin';
+$password = 'Att1cuss@Att1cuss@';
 
 //directory relative to this file to search for databases (if false, manually list databases in the $databases variable)
-$directory = '.';
+$directory = '../sqlite';
 
 //whether or not to scan the subdirectories of the above directory infinitely deep
 $subdirectories = false;
