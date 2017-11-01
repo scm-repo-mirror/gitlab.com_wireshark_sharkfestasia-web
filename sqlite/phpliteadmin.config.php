@@ -23,7 +23,7 @@ $subdirectories = false;
 $databases = array(
 	array(
 		'path'=> '',
-		'name'=> 'sf18us-speakers.db'
+		'name'=> 'sf18asia-speakers.db'
 	),
 	array(
 		'path'=> 'database2.sqlite',
