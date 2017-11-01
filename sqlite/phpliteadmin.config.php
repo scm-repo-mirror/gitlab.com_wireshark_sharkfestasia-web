@@ -13,7 +13,7 @@
 $password = 'Att1cuss@Att1cuss@';
 
 //directory relative to this file to search for databases (if false, manually list databases in the $databases variable)
-$directory = '../sqlite';
+$directory = '$_SERVER['DOCUMENT_ROOT'] . "/../sqlite/sf18asia-speakers.db';
 
 //whether or not to scan the subdirectories of the above directory infinitely deep
 $subdirectories = false;
