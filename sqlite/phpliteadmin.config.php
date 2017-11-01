@@ -22,8 +22,8 @@ $subdirectories = false;
 //if any of the databases do not exist as they are referenced by their path, they will be created automatically
 $databases = array(
 	array(
-		'path'=> '',
-		'name'=> 'sf18asia-speakers.db'
+		'path'=> 'sf18asia-speakers.db',
+		'name'=> 'sf18asiaspeakers'
 	),
 	array(
 		'path'=> 'database2.sqlite',
