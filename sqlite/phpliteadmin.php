@@ -106,7 +106,7 @@ function leet_text($value)
 /* ---- Advanced options ---- */
 
 //changing the following variable allows multiple phpLiteAdmin installs to work under the same domain.
-$cookie_name = 'pla3412';
+$cookie_name = 'pla3413';
 
 //whether or not to put the app in debug mode where errors are outputted
 $debug = false;
