@@ -12,7 +12,7 @@ body {
     
 }
 
-li {color: #d6d6d6}
+li {color: #595959;}
 
 .header {width: 100%;
     position: fixed;
@@ -123,7 +123,7 @@ li {color: #d6d6d6}
 @media (min-width: 1200px) {
     .reg-header {padding-bottom: 30px; height: 333px;}
     .agenda-header {padding-bottom: 30px; height: 333px;}
-    .reg-image {background: url('../img/reg-image.jpg'); background-size: cover;}
+    .reg-image {background: url('../img/register-image.jpg'); background-size: cover;}
     .agenda-image {background: url('../img/agenda-image.jpg'); background-size: cover;}
     .why-image {background: url('../img/about-img.jpg'); background-size: cover;}
     .first-img {background: url('../img/sf16eu.jpg'); background-size: cover;}
@@ -223,7 +223,7 @@ li {color: #d6d6d6}
   .navbar-toggle {margin-right: 5px;}
   .grid-row {padding-bottom: 0px !important;}
   .thumbnail .btn-primary {padding: 10px !important;}
-  .thumbnail p {margin: 0px auto;}
+  .thumbnail p {margin: 0px auto; text-shadow: none !important;}
   .thumbnail {text-align: center;}
   .thumbnail ol {list-style-type: none !important; padding-left: 0px !important;}
 }
@@ -246,6 +246,9 @@ li {color: #d6d6d6}
     .why-list li {font-size: 1.35rem;}
     .first-list li {font-size: 1.15rem;}
    .why-reasons {padding-bottom: 10rem !important;}
+   .first-reasons {    padding: .5rem !important; }
+   .first-reason-text {padding: 1rem !important; left: 7rem !important; top: .1rem !important;}
+    .reasons-spacing {padding-bottom: 15rem;}
 }
 
 @media (max-width: 501px) {
@@ -272,7 +275,12 @@ li {color: #d6d6d6}
   .table-responsive>.table>tbody>tr>th:first-child {font-size: 1rem; padding:3px;}
   .table-responsive>.table>tbody>tr>th>p {font-size: 1.1rem;}
 
+
 } 
+
+@media (max-width: 425px) {
+   .reasons-spacing {padding-bottom: 28rem;}
+}
 
 
 .grid-row {padding-bottom: 60px;}
@@ -300,11 +308,11 @@ li {color: #d6d6d6}
 
 
 .about-text {}
-.about-text p{text-shadow: none; color: #d6d6d6; letter-spacing: 0px; font-size: 16px; font-family: "Helvetica";}
+.about-text p{text-shadow: none; color: #595959; letter-spacing: 0px; font-size: 16px; font-family: "Helvetica";}
 .about-text h2:first-child {margin-top: 0px;}
 
 .about-gallery {padding-bottom: 30px; margin-top: 40px; display: contents;}
-.about-gallery img { border-radius: 9px; padding: 2rem;}
+.about-gallery img { border-radius: 25px; padding: 2rem;}
 
 .about-header {padding-right: 0px; padding-left: 0px; padding-bottom: 30px; height: 350px;}
 .about-image {background: url('../img/campus-map.jpg'); background-size: cover; }
@@ -312,8 +320,8 @@ li {color: #d6d6d6}
 /* SPONSORS PAGE CSS */
 .sponsors-background {background: url('/img/sponsors/sponsors-background.jpg');}
 
-.sponsors-page h1,h2,h3,h4,h5,h6 {color: white;}
-.sponsors-page p {text-shadow: none !important; letter-spacing: 0px; font-size: 16px; font-family: 'Helvetica'; padding-top: 10px;}
+.sponsors-page h1,h2,h3,h4,h5,h6 {color: #595959;}
+.sponsors-page p {color: #595959; text-shadow: none !important; letter-spacing: 0px; font-size: 16px; font-family: 'Helvetica'; padding-top: 10px;}
 .sponsors-page .col-lg-6:last-child {padding-bottom: 20px;}
 .sponsors-page img {width: 300px; padding-bottom: 2rem; padding-top: 2rem;}
 .sponsors-page h2 {clear:both; padding-top: 20px;}
@@ -395,11 +403,11 @@ li {color: #d6d6d6}
 
 .thead-default {
     background: #f4f8fe !important;
-    color: white;
+    color: #595959;
     font-size: 15px;
     font-weight: 100;
     text-transform: uppercase;
-    border: 1px solid white;
+    border: 1px solid #595959;
 }
 .thead-default > th {vertical-align: bottom !important; text-align: center;
 }
@@ -414,10 +422,10 @@ li {color: #d6d6d6}
 }
 
 .reg-header {padding-right: 0px; padding-left: 0px;}
-.reg-header-background {background-color: #f4f8fe; height: 333px; color: white; display: flex;
+.reg-header-background {background-color: rgb(241, 241, 241); height: 333px; color: white; display: flex;
   justify-content: center;
   align-items: center;}
-.reg-header-background p {font-family: 'helvetica'; }
+.reg-header-background p {font-family: 'helvetica'; color: #595959; text-shadow: none; font-weight: 400;}
 .reg-header-background h2 {font-size: 44px;}
 .reg-header-background > h2 > p {font-size: 18px; padding-top: 17px; padding-bottom: 7px;}
 .reg-table {padding-top: 20px; padding-bottom: 20px; display: flex;}
@@ -427,7 +435,7 @@ li {color: #d6d6d6}
 .reg-accordion {padding-bottom: 30px;}
 .reg-accordion .card {margin-bottom: 0px;}
 .reg-accordion .card-header{ background-color: #f4f8fe; padding: 3px; padding-left: 10px;}
-.reg-accordion .card-header a{text-decoration: none; color: white; text-transform: uppercase; letter-spacing: 1px;}
+.reg-accordion .card-header a{text-decoration: none; color: #595959; text-transform: uppercase; letter-spacing: 1px;}
 .reg-accordion .card-header a:hover{color: #92c4f4;}
 .reg-accordion .card-block {font-family: 'helvetica'; letter-spacing: .5px;}
 .reg-accordion .table-striped th{font-weight: 100;}
@@ -523,7 +531,7 @@ textarea {height: 180px; width: 80%;}
 .schedule-table img {padding: 2px; padding-top: 3px; padding-bottom: 3px; border-radius: 17px; background-color: white;}
 
 .agenda-header {padding-right: 0px; padding-left: 0px;}
-.agenda-header-background {background-color: #000d1d; height: 333px; color: white; display: flex;
+.agenda-header-background {background-color: rgb(241, 241, 241); height: 333px; color: white; display: flex;
   justify-content: center;
   align-items: center;}
 .agenda-header-background p {font-family: 'helvetica'; }
@@ -570,11 +578,11 @@ textarea {height: 180px; width: 80%;}
 }
 
 /* CONFIRMATION CSS */
-.about-text li {color: #d6d6d6; font-family: helvetica; letter-spacing: 0px; font-size: 16px;}
+.about-text li {color: #595959; font-family: helvetica; letter-spacing: 0px; font-size: 16px;}
 
 
 /* Why Attend CSS */
-.why-attend p {font-family: 'helvetica'; letter-spacing: 0rem; font-size: 1.5rem; }
+.why-attend p {font-family: 'helvetica'; letter-spacing: 0rem; font-size: 1.5rem; text-shadow: none; color: rgb(89, 89, 89);}
 
 .why-body { padding: 3.2rem;}
 .why-body button {border-radius: 1rem; border-radius: 1rem; width: 100%; border: 0px; padding: 10px; letter-spacing: 1px;
@@ -595,7 +603,7 @@ font-size: 2rem; color: #fff; background-color: #337ab7;
 .why-table {display: table;}
 .round-background {width: 6rem; height: 6rem; background: #0009; border-radius: 100%; 
 }
-.round-background h2 {margin: 0; line-height: 6rem;
+.round-background h2 {margin: 0; line-height: 6rem; color: white;
 text-align: center;
 }
 
@@ -603,10 +611,12 @@ text-align: center;
 .why-reason-text {padding:1rem; position: absolute; left: 10rem; top: 2.7rem;
 }
 
-.orange-h2 {color: #f2803a; display: flow-root; text-align: center;}
+.orange-h2 {color: rgb(89, 89, 89); display: flow-root; text-align: center;}
 
 /* First Time CSS */
-  .first-attend p {font-family: 'helvetica'; letter-spacing: 0rem; font-size: 1.5rem;} 
+  .first-attend p {font-family: 'helvetica'; letter-spacing: 0rem; font-size: 1.5rem; color: rgb(89, 89, 89); text-shadow: none;} 
+
+.first-background > h1 {color: rgb(89, 89, 89); }
 
 .first-body { padding: 3.2rem; padding-bottom: 5rem;}
 .first-body button {border-radius: 1rem; border-radius: 1rem; width: 100%; border: 0px; padding: 10px; letter-spacing: 1px;
@@ -627,10 +637,12 @@ font-size: 2rem; color: #fff; background-color: #337ab7;
 
 .first-list {display: inline-flex; margin-bottom: 0px; font-family: "Helvetica"; font-size: 18px; letter-spacing: 0px; padding:0px;}
 .first-list li {padding: .8rem; color: white;}
-.first-list > li > a {color: white;}
+.first-list > li > a {color: rgb(89, 89, 89);}
 
 .first-tips-list {list-style-type: circle; font-family: 'helvetica'; letter-spacing: 0px; font-size: 1.6rem;}
 .first-tips-list li {padding: .5rem;}
+
+#faq {color: white;}
 
 /* SharkByte CSS */
 

@@ -10,7 +10,7 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>SharkFest™ Europe</title>
+    <title>SharkFest™ Asia</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -51,7 +51,7 @@
 
                     <a class="navbar-brand" href="index.php">
                     <p>
-                            <img class="header-logo" style="" src="img/sflogo-small.png">SharkFest'17 Europe<br><span>Nov 7th-10th • Estoril, Portugal</span></p>
+                            <img class="header-logo" style="" src="img/sflogo-small.png">SharkFest'17 Asia<br><span>Apr 9th-11th • Estoril, Portugal</span></p>
                     </a>
                 </div>
                 <!-- Collect the nav links, forms, and other content for toggling -->
@@ -61,12 +61,15 @@
                             <a href="about.php">About</a>
                         </li>
                         
-                        <li>
+                        <!--<li>
                             <a href="agenda.php">Agenda</a>
-                        </li>
+                        </li>-->
                        
                         <li>
                             <a href="register.php">Registration</a>
+                        </li>
+                        <li>
+                            <a href="why-attend.php">Why Attend</a>
                         </li>
                         <li>
                             <a href="lodging.php">Lodging</a>
