@@ -136,12 +136,12 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
-					      <th>Payment for SharkFest is by credit card.  POs are accepted for commercial businesses registering multiple attendees and government agencies only.</th>
+					      <th>Payment for SharkFest is by credit card.</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Available SharkFest Discounts*</th>
 					      <th><p>
-					      		• Full-time CS students, CS faculty and IT staff of accredited educational institutions<br>
+					      		• Full-time CS students of accredited educational institutions<br>
 					      		• Active-duty military personnel<br>
 					      		• Veterans<br>
 					      		• Returning SharkFester <br><br>
