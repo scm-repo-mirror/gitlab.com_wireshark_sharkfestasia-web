@@ -5,8 +5,8 @@
 		
 	</div>
 	<div class="col-lg-7 reg-header-background">
-		<h2>SharkFest'18 ASIA Registration
-			<p>Full registration is open. Attendance is limited, so don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!</p>
+		<h2>SharkFest<span style="letter-spacing: -5px;">'</span>18 ASIA Registration
+			<p>Early bird registration is open. Attendance is limited, so register early and don’t miss out on this opportunity to learn with the best packet analysis experts on the planet.</p>
 			<a target="_blank" href="#">
 				<button type="button" class="btn btn-primary btn-xl">Register Now!</button>
 			</a>
@@ -60,7 +60,7 @@
 			        <table class="table table-striped">
 					  <tbody>
 					    <tr>
-					      <th scope="row">Conference Keynotes by Industry Luminaries</th>
+					      <th scope="row">Conference Keynotes by Wireshark project founder, Gerald Combs</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">2 Days of Instructional Sessions delivered by Wireshark Experts</th>

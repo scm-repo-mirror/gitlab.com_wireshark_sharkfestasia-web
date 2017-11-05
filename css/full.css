@@ -415,7 +415,7 @@ li {color: #595959;}
 .table {margin-bottom: 0px;}
 
 .table > tbody > tr > td {
-    font-family: 'helvetica'; letter-spacing: 0.5px;
+    font-family: 'helvetica'; letter-spacing: 0.5px; text-align: center;
 }
 .table > tbody > tr > th {
     font-family: 'helvetica'; letter-spacing: 0.5px;

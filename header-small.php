@@ -51,7 +51,7 @@
 
                     <a class="navbar-brand" href="index.php">
                     <p>
-                            <img class="header-logo" style="" src="img/sflogo-small.png">SharkFest'18 ASIA<br><span>Apr 9th-11th • Estoril, Portugal</span></p>
+                            <img class="header-logo" style="" src="img/sflogo-small.png">SharkFest'18 ASIA<br><span>Apr 9th-11th • Singapore</span></p>
                     </a>
                 </div>
                 <!-- Collect the nav links, forms, and other content for toggling -->
