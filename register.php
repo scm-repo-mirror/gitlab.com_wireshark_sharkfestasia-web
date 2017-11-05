@@ -60,7 +60,7 @@
 			        <table class="table table-striped">
 					  <tbody>
 					    <tr>
-					      <th scope="row">Conference Keynotes by Wireshark project founder, Gerald Combs</th>
+					      <th scope="row">Conference Keynote by Wireshark project founder, Gerald Combs</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">2 Days of Instructional Sessions delivered by Wireshark Experts</th>
