@@ -462,6 +462,8 @@ li {color: #595959;}
 
 .reg-header-background form {display: inline-flex;}
 
+.cancellation {text-align: left !important;}
+
 /* SpeakApp CSS */
 textarea {height: 180px; width: 80%;}
 

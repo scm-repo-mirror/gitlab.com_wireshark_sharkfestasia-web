@@ -143,9 +143,7 @@
 					      <th><p>
 					      		• Full-time CS students of accredited educational institutions<br>
 					      		• Active-duty military personnel<br>
-					      		• Veterans<br>
-					      		• Returning SharkFester <br><br>
-					      		*Please contact sharkfest@wireshark.org for discounts and how to have them applied to your SharkFest registration fees.<br><br>
+					      		*Please contact <a href="mailto:sharkfest@riverbed.org">sharkfest@riverbed.org</a> for discount codes and information.<br><br>
 					      		
 					      	  </p>
 					     </th>
@@ -162,11 +160,11 @@
 					  </thead>
 					  <tbody>
 					    <tr>
-					      <td scope="row">14 days or more before the SharkFest’18 ASIA Conference start date</th>
+					      <td class="cancellation" scope="row">14 days or more before the SharkFest’18 ASIA Conference start date</th>
 					      <td>Full Refund minus $100 Administration Fee</td>
 					    </tr>
 					    <tr>
-					      <td scope="row">Less than 14 days before the SharkFest’18 ASIA Conference start date</th>
+					      <td class="cancellation" scope="row">Less than 14 days before the SharkFest’18 ASIA Conference start date</th>
 					      <td>No Refund</td>
 					    </tr>
 					  </tbody>
@@ -212,7 +210,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">About</th>
-					      <th><p>Join Laura Chappell, Founder of Wireshark University, for a 3-day, Hands-On “Troubleshooting with Wireshark” course that precedes the start of SharkFest.
+					      <th><p>Join Laura Chappell, Founder of Wireshark University, for a 1-day, Hands-On “Troubleshooting with Wireshark” course that precedes the start of SharkFest.
 					      This course will teach you how to:</p>
 					      		<ul>
 					      			<li>• Find the cause of slow file transfers</li>
@@ -237,11 +235,11 @@
 					  </thead>
 					  <tbody>
 					    <tr>
-					      <td scope="row">14 days or more before the “Troubleshooting with Wireshark” start date</th>
+					      <td class="cancellation" scope="row">14 days or more before the “Troubleshooting with Wireshark” start date</th>
 					      <td>Full Refund minus $100 administrative fee</td>
 					    </tr>
 					    <tr>
-					      <td scope="row">Less than 14 days before the “Troubleshooting with Wireshark” start date</th>
+					      <td  class="cancellation"scope="row">Less than 14 days before the “Troubleshooting with Wireshark” start date</th>
 					      <td>No Refund</td>
 					    </tr>
 					  </tbody>
