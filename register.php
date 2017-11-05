@@ -69,9 +69,6 @@
 					      <th scope="row">Beginner/Intermediate/Advanced/Developer Tracks</th>
 					    </tr>
 					    <tr>
-					      <th scope="row">“The Reef” Drop-in Hands-on Lab and Mentoring Area</th>
-					    </tr>
-					    <tr>
 					      <th scope="row">Welcome Dinner, Packet Challenges & Socializing</th>
 					    </tr>
 					    <tr>
@@ -79,9 +76,6 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">The Packet Doctor is In! Packet Trace Analysis with the Experts</th>
-					    </tr>
-					    <tr>
-					      <th scope="row">SharkBytes!!</th>
 					    </tr>
 					  </tbody>
 					</table>
@@ -113,15 +107,13 @@
 					      		• To Test your Wireshark Chops<br>
 					      		• To Network, Socialize, and Share Knowledge with Like-Minded Wireshark Enthusiasts<br>
 					      		• To Enhance your Wireshark User Experience<br>
-					      		• To Entertain Attendees with your Shark Byte Presentation!<br>
-					      	
 					      </th>
 					    </tr>					    
 					    <tr>
 					      <th scope="row">What's the Schedule?</th>
 					      <th>April 9th: Badge Pick-Up/Registration, Welcome Dinner<br>
-								June 10th: Keynote, Sessions, The Reef, Developer Den, Sponsor Technology Showcase, Packet Challenge<br>
-								June 11th: Sessions, The Reef, Developer Den, “I Know Gerald” Challenge Dinner<br>
+								June 10th: Keynote, Sessions, Developer Den, Sponsor Technology Showcase, Packet Challenge<br>
+								June 11th: Sessions, Developer Den, Packet Challenge Awards and Farewell Reception<br>
 								
 					    </tr>
 					    <tr>
