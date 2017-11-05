@@ -10,7 +10,7 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>SharkFest™ Asia</title>
+    <title>SharkFest™ ASIA</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -50,7 +50,7 @@
 
                     <a class="navbar-brand" href="index.php">
                         <p>
-                            <img class="header-logo" style="" src="/img/sflogo-small.png">SharkFest'18 Asia<br><span>April 9th-11th • Singapore</span></p></a>
+                            <img class="header-logo" style="" src="/img/sflogo-small.png">SharkFest'18 ASIA<br><span>April 9th-11th • Singapore</span></p></a>
 
                 </div>
                 <!-- Collect the nav links, forms, and other content for toggling -->
