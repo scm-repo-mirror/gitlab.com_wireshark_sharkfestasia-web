@@ -402,10 +402,11 @@ $conn    = Connect();
 $query = "INSERT into sf18asiaspeakers (fName, lName, email, cell, company, title, address, address2, city, state, zip, shirt, bio, preTitle, subTitle, format, abstract, audience, additional) VALUES ('" . $fName . "', '" . $lName . "', '" . $email . "', '" . $cell . "', '" . $company . "', '" . $title . "', '" . $address . "', '" . $address2 . "', '" . $city . "', '" . $state . "', '" . $zip . "', '" . $shirt . "', '" . $bio . "', '" . $preTitle . "', '" . $subTitle . "', '" . $format . "', '" . $abstract . "', '" . $audience . "', '" . $additional . "')";
 
 
-
+echo "<pre>";
 print_r($query);
 print_r($success);
 print_r($conn);
+echo "</pre>";
 
 $success = $conn->query($query);
         if (!$success) {
