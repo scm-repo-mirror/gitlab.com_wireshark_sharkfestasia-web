@@ -393,22 +393,14 @@ $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
  
  
 <?php
-echo "<h2>Test 1 </h2>"; 
+
 
 include_once 'connection.php';
-echo "<h2>Test 3</h2>";
+
 $conn    = Connect();
 
 
 $query = "INSERT into sf18asiaspeakers (fName, lName, email, cell, company, title, address, address2, city, state, zip, shirt, bio, preTitle, subTitle, format, abstract, audience, additional) VALUES ('" . $fName . "', '" . $lName . "', '" . $email . "', '" . $cell . "', '" . $company . "', '" . $title . "', '" . $address . "', '" . $address2 . "', '" . $city . "', '" . $state . "', '" . $zip . "', '" . $shirt . "', '" . $bio . "', '" . $preTitle . "', '" . $subTitle . "', '" . $format . "', '" . $abstract . "', '" . $audience . "', '" . $additional . "')";
-
-
-echo "<h2>Test</h2>";
-echo "<pre>";
-print_r($query);
-print_r($success);
-print_r($conn);
-echo "</pre>";
 
 $success = $conn->query($query);
         if (!$success) {
