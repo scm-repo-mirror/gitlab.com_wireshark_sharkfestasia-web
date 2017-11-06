@@ -392,7 +392,7 @@ $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
  
 <?php
 echo "<h2>Test</h2>"; 
-require 'connection.php';
+include_once 'connection.php';
 echo "<h2>Test</h2>";
 $conn    = Connect();
 
