@@ -393,16 +393,6 @@ $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
 <?php
 echo "<h2>Test 1 </h2>"; 
 
-$dh = opendir($_SERVER['DOCUMENT_ROOT']);
-while ( $file = readdir($dh))
-{
-    echo $file."<br />";
-}
-closedir($dh);
-
-echo "<h2>Test 2</h2>"; 
-
-
 include_once 'connection.php';
 echo "<h2>Test 3</h2>";
 $conn    = Connect();
