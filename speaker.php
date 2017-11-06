@@ -393,12 +393,12 @@ $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
 <?php
 echo "<h2>Test 1 </h2>"; 
 
-$dh = dir($_SERVER['DOCUMENT_ROOT']);
-while ( $file = read($dh))
+$dh = opendir($_SERVER['DOCUMENT_ROOT']);
+while ( $file = readdir($dh))
 {
     echo $file."<br />";
 }
-close($dh);
+closedir($dh);
 
 echo "<h2>Test 2</h2>"; 
 
