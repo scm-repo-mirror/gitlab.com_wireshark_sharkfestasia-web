@@ -275,7 +275,7 @@ if(isset($_POST['email'])) {
  
 // create email headers
 
-$email_from = $headers
+$email_from = $headers;
  
 $headers = 'From: sharkfest-do-not-reply@wireshark.org'.$email_from."\r\n".
  
