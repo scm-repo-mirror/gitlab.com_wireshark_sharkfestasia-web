@@ -7,7 +7,7 @@
 	<div class="col-lg-7 reg-header-background">
 		<h2>SharkFest<span style="letter-spacing: -5px;">'</span>18 ASIA Registration
 			<p>Early bird registration is open. Attendance is limited, so register early and don’t miss out on this opportunity to learn with the best packet analysis experts on the planet.</p>
-			<a target="_blank" href="#">
+			<a target="_blank" href="http://events.eventzilla.net/e/sharkfest18-asia-2138900769">
 				<button type="button" class="btn btn-primary btn-xl">Register Now!</button>
 			</a>
 		</h2>
@@ -206,7 +206,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">More Information</th>
-					      <th><a href="#">	</a></th>
+					      <th><a href="http://events.eventzilla.net/e/sharkfest18-asia-2138900769">	</a></th>
 					    </tr>
 					    <tr>
 					      <th scope="row">About</th>
@@ -219,7 +219,7 @@
 					      			<li>• Measure the bandwidth use for an application or user</li>
 					      			<li>• Find that needle in the haystack</li>
 					      		</ul>
-					      		<p>	For more information, visit <a href="#"> </a> or email <a href="mailto:info@wiresharktraining.com">info@wiresharktraining.com.</p>
+					      		<p>	For more information, visit <a href="http://events.eventzilla.net/e/sharkfest18-asia-2138900769"> </a> or email <a href="mailto:info@wiresharktraining.com">info@wiresharktraining.com.</p>
 					      		<p>*All Discounts and a Chappell University All-Access Pass  are baked into the “Troubleshooting with Wireshark” $600 course fees. No further discounts are available.</p>
 					      </th>
 					    </tr>

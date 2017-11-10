@@ -5,7 +5,7 @@
 		
 			<div class="col-sm-12 col-md-12">
 			    <div class="thumbnail">
-			    <a target="_blank" href="#">
+			    <a target="_blank" href="http://www.ntu.edu.sg/nec/guestrooms/Pages/Guestrooms.aspx">
 			      	<img src="img/nec-room.jpg" alt="...">
 			    </a>
 			      <div class="caption">
@@ -17,7 +17,7 @@
 			        	<li>Coffee and tea making facilities</li>
 			        	<li>Handicapped-friendly rooms</li>
 			        </ol>
-			        <p><a href="#" role="button">Learn More</a></p>
+			        <p><a href="http://www.ntu.edu.sg/nec/guestrooms/Pages/Guestrooms.aspx" role="button">Learn More</a></p>
 			      </div>
 			    </div>
 			</div>
