@@ -25,6 +25,13 @@
 
                     </p>
                 </div>
+            <h2 style=""><u>Honorary Sponsor</u></h2>
+                <div class="col-lg-12 clear-both">
+                    <a target="_blank" href="http://www.lovemytool.com/">
+                        <img src="img/sponsors/lovemytool.png">
+                    </a>
+                    <p><strong>LoveMyTool</strong> is an Open Internet Community for Network Analysis, Monitoring and Management technology reviews. We review open source solutions to cyber evidence technology and articles from top network and protocol analysts and are sponsored by the finest companies in our industry!
+                </div>
             
         </div>
     </div>
