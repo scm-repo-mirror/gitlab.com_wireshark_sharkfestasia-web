@@ -4,6 +4,7 @@
 	<div class="row">
 		
 			<div class="col-sm-12 col-md-12">
+				<h2>Room reservations will be available starting January 1st.</h2>
 			    <div class="thumbnail">
 			    <a target="_blank" href="http://www.ntu.edu.sg/nec/guestrooms/Pages/Guestrooms.aspx">
 			      	<img src="img/nec-room.jpg" alt="...">

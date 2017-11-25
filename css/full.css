@@ -580,7 +580,7 @@ textarea {height: 180px; width: 80%;}
 }
 
 /* CONFIRMATION CSS */
-.about-text li {color: #595959; font-family: helvetica; letter-spacing: 0px; font-size: 16px;}
+.about-text li {color: #595959; font-family: helvetica; letter-spacing: 0px; font-size: 16px; font-weight: 100;}
 
 
 /* Why Attend CSS */

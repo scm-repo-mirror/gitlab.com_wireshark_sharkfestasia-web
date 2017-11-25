@@ -113,7 +113,7 @@
 				<h2>5</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong>Laura Chappell!</strong>  Jettison your analytical skills to untold heights by attending a 2-day pre-conference troubleshooting class with one of the planet’s foremost Wireshark trainers.</p>
+				<p><strong>Laura Chappell!</strong>  Jettison your analytical skills to untold heights by attending a 1-day pre-conference troubleshooting class with one of the planet’s foremost Wireshark trainers.</p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
