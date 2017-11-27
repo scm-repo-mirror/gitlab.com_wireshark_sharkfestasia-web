@@ -77,7 +77,7 @@
                 <div class="col-xs-6 col-lg-6 fullcolumn about-background">
                     <a class="textdec-none" href="speakerapp.php">
                                 <h3>Call for SharkFest’18 ASIA Session Submissions is On!</h3>
-                                <p>SharkFest’17 Asia session submissions are now being accepted.  Session content guidelines and the topic submission form are available here.</p>
+                                <p>SharkFest’18 Asia session submissions are now being accepted.  Session content guidelines and the topic submission form are available here.</p>
                     </a>
                 </div>
             </div>
