@@ -7,6 +7,7 @@
     	<div class="row sponsors-page">
             
                 <h3 style="margin-bottom: 35px;">If your company would like to sponsor SharkFest, please contact <a href="mailto:sharkfest@wireshark.org">sharkfest@wireshark.org</a>.</h3>
+                <h3><a href="assets/sponsor-doc.pdf">Sponsor Info Doc</a></h3>
                 <h1>SharkFest'18 ASIA Sponsors</h1>
                 <h2><u>Host Sponsors</u></h2>
                 <div class="col-lg-12"> 
