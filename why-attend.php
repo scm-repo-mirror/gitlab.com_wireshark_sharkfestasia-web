@@ -89,7 +89,7 @@
 				<h2>2</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong> Build diagnostic muscle </strong>by attending a selection of 36 Wireshark-centric sessions ranging from beginner to advanced/developer levels. </p>
+				<p><strong> Build diagnostic muscle </strong>by attending a selection of 20 Wireshark-centric sessions ranging from beginner to advanced/developer levels. </p>
 			</div>
 		</div>
 		<div class="col-md-6 col-sm-12 why-reasons">
@@ -145,7 +145,7 @@
 				<h2>9</h2>
 			</div>
 			<div class="why-reason-text">
-				<p><strong>   Fun.</strong> Whether on your own or joined by significant others, revel with attendees at evening social events and in the splendorous Estoril environs! </p>
+				<p><strong>   Fun.</strong> Revel with attendees at evening social events and on the beautiful Nanyang Technological University campus! </p>
 			</div>
 		</div>
 	</div>
