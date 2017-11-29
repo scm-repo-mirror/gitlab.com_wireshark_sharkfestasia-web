@@ -26,7 +26,7 @@
             <a href='img/sharkfest17gallery/5.jpg' data-lightbox="sf17"></a>
             <a href='img/sharkfest17gallery/5-5.JPG' data-lightbox="sf17"></a>
             <a href='img/sharkfest17gallery/6.jpg' data-lightbox="sf17"></a>
-            <a href='img/sharkfest17gallery/6-5.JPG' data-lightbox="sf17"></a>
+            
             <a href='img/sharkfest17gallery/7.JPG' data-lightbox="sf17"></a>
             <a href='img/sharkfest17gallery/7-5.JPG' data-lightbox="sf17"></a>
             <a href='img/sharkfest17gallery/8.JPG' data-lightbox="sf17"></a>
