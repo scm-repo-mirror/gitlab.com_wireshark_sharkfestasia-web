@@ -311,8 +311,8 @@ li {color: #595959;}
 .about-text p{text-shadow: none; color: #595959; letter-spacing: 0px; font-size: 16px; font-family: "Helvetica";}
 .about-text h2:first-child {margin-top: 0px;}
 
-.about-gallery {padding-bottom: 30px; margin-top: 40px; display: contents; max-width: 300px;}
-.about-gallery img { border-radius: 25px; padding: 2rem;}
+.about-gallery {padding-bottom: 30px; margin-top: 40px; display: contents; }
+.about-gallery img { border-radius: 25px; padding: 2rem;max-width: 300px;}
 
 .about-header {padding-right: 0px; padding-left: 0px; padding-bottom: 30px; height: 350px;}
 .about-image {background: url('../img/campus-map.jpg'); background-size: cover; }
