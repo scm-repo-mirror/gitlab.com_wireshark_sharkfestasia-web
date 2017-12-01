@@ -67,7 +67,7 @@
 					<h2>4</h2>
 				</div>
 				<div id="tips" class="first-reason-text">
-					<p><strong>Download the SharkFest’17 Europe App</strong>.  Familiarize yourself with the most current session agenda, speaker bios, social events, last-minute event changes, and give session and instructor feedback.</p>
+					<p><strong>Download the SharkFest’18 ASIA App</strong>.  Familiarize yourself with the most current session agenda, speaker bios, social events, and more by downloading the Guidebook app and then searching for SharkFest’18 ASIA, which will be available 30 days before the conference start date.</p>
 				</div>
 			</div>
 		</div>
