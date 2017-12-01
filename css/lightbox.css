@@ -23,7 +23,7 @@ body:after {
   text-align: center;
   line-height: 0;
   font-weight: normal;
-  display: none;
+  display: none !important;
 }
 
 .lightbox .lb-image {
