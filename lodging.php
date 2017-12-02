@@ -4,7 +4,7 @@
 	<div class="row">
 		
 			<div class="col-sm-12 col-md-12">
-				<h2>To book your room at the Nanyang Executive Center, please complete the <a href="docs/room-res.docx">booking form </a>and<a href="docs/credit-card.pdf"> credit card authorization form</a>. Please email both completed forms to<a href="mailto:nec-rsvn@ntu.edu.sg"> nec-rsvn@ntu.edu.sg</a>, or fax the forms to +65 6794 7860.</h2>
+				<!--<h2>To book your room at the Nanyang Executive Center, please complete the <a href="docs/room-res.docx">booking form </a>and<a href="docs/credit-card.pdf"> credit card authorization form</a>. Please email both completed forms to<a href="mailto:nec-rsvn@ntu.edu.sg"> nec-rsvn@ntu.edu.sg</a>, or fax the forms to +65 6794 7860.</h2>-->
 			    <div class="thumbnail">
 			    <a target="_blank" href="http://www.ntu.edu.sg/nec/guestrooms/Pages/Guestrooms.aspx">
 			      	<img src="img/nec-room.jpg" alt="...">
