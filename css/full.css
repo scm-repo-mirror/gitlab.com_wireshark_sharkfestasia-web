@@ -483,7 +483,7 @@ textarea {height: 180px; width: 80%;}
 .post-body select {color: black;}
 
 /* Lodging Page CSS */
-.lodging-p {color:#595959; font-family: 'helvetica'; text-shadow: none;}
+.lodging-p {color:#595959; font-family: 'helvetica'; text-shadow: none; letter-spacing: .5px;}
 
 .clear-left {clear: left;}
 
