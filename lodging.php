@@ -14,7 +14,7 @@
 			        <ol>
 			        	<li>On-campus, single and double dorm rooms with private bathroom</li>
 			        	<ol>
-			        		<li>Deluxe Single, $160 SGD (+ 10% service charge & prevailing government taxes)</li>
+			        		<li>Deluxe Single, $160 SGD (+10% service charge & prevailing government taxes)</li>
 			        		<li>Deluxe Queen /2 Twin Beds, $180 SGD (+10% service charge & prevailing government taxes)</li>
 			        	</ol>	
 			        	<li>Rates include complimentary breakfast and Internet access</li>
