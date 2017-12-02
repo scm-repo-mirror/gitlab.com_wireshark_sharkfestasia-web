@@ -12,11 +12,18 @@
 			      <div class="caption">
 			        <h4>Nanyang Executive Center Guest Rooms</h4>
 			        <ol>
-			        	<li>On-campus, 2-bedroom dorms with private bathroom</li>
-			        	<li>Complimentary local calls and Internet access</li>
-			        	<li>Individually controlled air-conditioning</li>
-			        	<li>Coffee and tea making facilities</li>
+			        	<li>On-campus, single and double dorm rooms with private bathroom</li>
+			        	<ol>
+			        		<li>Deluxe Single, $160 SGD (+ 10% service charge & prevailing government taxes)</li>
+			        		<li>Deluxe Queen /2 Twin Beds, $180 SGD</li>
+			        		<li>Room rates are subject to a 10% service charge & prevailing government taxes</li>
+			        	</ol>	
+			        	<li>Rates include complimentary breakfast and Internet access</li>
+			        	<li>Complimentary local calls</li>
+			        	<li>Individually-controlled air conditioning</li>
+			        	<li>Coffee and tea-making facilities</li>
 			        	<li>Handicapped-friendly rooms</li>
+			        	
 			        </ol>
 			        <p class="lodging-p">To book your room at the Nanyang Executive Center, please complete the <a href="docs/room-res.docx">booking form </a>and<a href="docs/credit-card.pdf" download> credit card authorization form</a>. Please email both completed forms to<a href="mailto:nec-rsvn@ntu.edu.sg"> nec-rsvn@ntu.edu.sg</a>, or fax the forms to +65 6794 7860.</p>
 			        <p class="lodging-p">Note: Please read <a href="http://www.ntu.edu.sg/nec/guestrooms/Pages/booking.aspx">Nanyang's reservation rules and regulations</a> before submitting your forms.</p>
