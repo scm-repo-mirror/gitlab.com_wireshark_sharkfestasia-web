@@ -19,7 +19,7 @@
 			        	<li>Handicapped-friendly rooms</li>
 			        </ol>
 			        <p class="lodging-p">To book your room at the Nanyang Executive Center, please complete the <a href="docs/room-res.docx">booking form </a>and<a href="docs/credit-card.pdf" download> credit card authorization form</a>. Please email both completed forms to<a href="mailto:nec-rsvn@ntu.edu.sg"> nec-rsvn@ntu.edu.sg</a>, or fax the forms to +65 6794 7860.</p>
-			        <p class="lodging-p">Note: Please read <a href="Note: Please read Nanyang's reservation rules and regulations before submitting your forms.">Nanyang's reservation rules and regulations</a> before submitting your forms.</p>
+			        <p class="lodging-p">Note: Please read <a href="http://www.ntu.edu.sg/nec/guestrooms/Pages/booking.aspx">Nanyang's reservation rules and regulations</a> before submitting your forms.</p>
 			        <p><a href="http://www.ntu.edu.sg/nec/guestrooms/Pages/Guestrooms.aspx" role="button">Learn More</a></p>
 			      </div>
 			    </div>
