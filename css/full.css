@@ -530,7 +530,7 @@ textarea {height: 180px; width: 80%;}
 .no-border {border-top: none !important;}
 
 .schedule-table > tbody > tr > th {vertical-align: middle;}
-.schedule-table p {color: white; text-shadow: none;}
+.schedule-table p {color: #595959; text-shadow: none;}
 .schedule-table tr {color: #595959;}
 .schedule-table img {padding: 2px; padding-top: 3px; padding-bottom: 3px; border-radius: 17px; background-color: white;}
 
