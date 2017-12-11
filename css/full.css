@@ -673,3 +673,5 @@ font-size: 2rem; color: #fff; background-color: #337ab7;
 .sharkbytes .submit-button {color: black;}
 
 .vh-100 {height: 70vh;}
+
+.col-sm-9 > p {color: #565656; text-shadow: none; font-family: 'helvetica';}

@@ -13,14 +13,14 @@
     <title>SharkFest™ ASIA</title>
 
     <!-- Bootstrap Core CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
-    <link href="css/full.css" rel="stylesheet">
+    <link href="../css/full.css" rel="stylesheet">
     <!-- Oswald Font -->
     <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,700" rel="stylesheet">
 
-    <link href="css/lightbox.css" rel="stylesheet" type="text/css">
+    <link href="../css/lightbox.css" rel="stylesheet" type="text/css">
 
 
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -29,7 +29,7 @@
         <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
-    <link rel='shortcut icon' href='/img/favicon.ico' type='image/x-icon'/ >
+    <link rel='shortcut icon' href='../img/favicon.ico' type='image/x-icon'/ >
 </head>
 
 
@@ -48,34 +48,34 @@
                         <span class="icon-bar"></span>
                     </button>
 
-                    <a class="navbar-brand" href="index.php">
+                    <a class="navbar-brand" href="../index.php">
                         <p>
-                            <img class="header-logo" style="" src="/img/sflogo-small.png">SharkFest'18 ASIA<br><span>April 9th-11th • Singapore</span></p></a>
+                            <img class="header-logo" style="" src="../img/sflogo-small.png">SharkFest'18 ASIA<br><span>April 9th-11th • Singapore</span></p></a>
 
                 </div>
                 <!-- Collect the nav links, forms, and other content for toggling -->
                 <div class="collapse navbar-collapse pull-right" id="bs-example-navbar-collapse-1">
                     <ul class="nav navbar-nav">
                         <li>
-                            <a href="/about.php">About</a>
+                            <a href="../about.php">About</a>
                         </li>
                         <li>
-                            <a href="/agenda.php">Agenda</a>
+                            <a href="../agenda.php">Agenda</a>
                         </li>                    
                         <li>
-                            <a href="/register.php">Registration</a>
+                            <a href="../register.php">Registration</a>
                         </li>
                         <li>
-                            <a href="/why-attend.php">Why Attend</a>
+                            <a href="../why-attend.php">Why Attend</a>
                         </li>
                         <li>
-                            <a href="/lodging.php">Lodging</a>
+                            <a href="../lodging.php">Lodging</a>
                         </li>
                         <li>
-                            <a href="/sponsors.php">Sponsors</a>
+                            <a href="../sponsors.php">Sponsors</a>
                         </li>
                         <li>
-                            <a href="/retrospective.php">Retrospective</a>
+                            <a href="../retrospective.php">Retrospective</a>
                         </li>
                     </ul>
                 </div>
