@@ -256,7 +256,7 @@
                                 <th>2:00pm - 3:15pm</th>
                                 <th><img src="img/littlefin.png"><img src="img/littlefin.png">
                                     <h4>17: The Packet Doctors are In!</h4>
-                                    <p>Drs: <a href="bios/hansang-bae">Hansang Bae,</a> <a href="bios/jasper-bongertz">Jasper Bongertz,</a> <a href="bios/laura-chappell">Laura Chappell,</a></p>
+                                    <p>Drs: <a href="bios/hansang-bae">Hansang Bae,</a> <a href="bios/sake-blok">Sake Blok,</a> <a href="bios/laura-chappell">Laura Chappell</a></p>
                                 </th>
                             </tr>
                             <tr>
