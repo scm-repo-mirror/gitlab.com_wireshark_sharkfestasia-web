@@ -146,7 +146,7 @@
                                 <th>11:15am - 12:30pm</th>
                                 <th><img src="img/littlefin.png">
                                     <h4>04: Wireshark Saves the Day! A Beginner’s Guide to Packet Analysis</h4>
-                                    <p>Instructor: <a href="">Maher Adib</a></p>
+                                    <p>Instructor: <a href="bios/maher-adib">Maher Adib</a></p>
                                 </th>            
                             </tr>
                             <tr>
