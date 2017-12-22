@@ -27,6 +27,13 @@
 
                     </p>
                 </div>
+            <h2><u>Angel Shark Sponsors</u></h2>
+            <div class="col-lg-12">
+                    <a target="_blank" href="http://www.profitap.com/">
+                        <img src="img/sponsors/profitap.png">
+                    </a>
+                    <p><strong>  PROFITAP</strong> designs and manufactures network visibility solutions for the security, forensics, deep packet capture, and network performance monitoring sectors. PROFITAP's extensive portfolio of copper and fiber TAPs, packet brokers, and field service troubleshooters, offers tailored solutions for network visibility and monitoring. With the release of the award-winning ProfiShark series, PROFITAP is providing a perfect packet capture solution for network analysis with Wireshark. Visit <a href="http://www.profitap.com">www.profitap.com</a> for more information.</p>
+                </div>
             <h2 style=""><u>Honorary Sponsor</u></h2>
                 <div class="col-lg-12 clear-both">
                     <a target="_blank" href="http://www.lovemytool.com/">
