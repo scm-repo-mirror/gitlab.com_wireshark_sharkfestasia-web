@@ -17,6 +17,7 @@
                         <li>To share use cases and knowledge among members of the Wireshark user and developer communities in a relaxed, informal milieu.</li>
                         <li>To remain a self-funded, independent, educational conference hosted by a corporate sponsor.</li>
                   </ol>
+                  <h3>Click <a href="assets/directions.pdf"> HERE</a> for directions on how to get to Nanyang Executive Centre</h3>
 		</div>
 		<div class="col-lg-4 col-md-12 about-gallery">
 			<a style="font-size: 25px;" data-lightbox="sf17" alt="Click Here to View Pictures from Sharkfest'17!" href='img/sharkfest17gallery/1.jpg'><img src="img/sharkfest17gallery/sf17gal.jpg" ></a></div>
