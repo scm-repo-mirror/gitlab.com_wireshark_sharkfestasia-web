@@ -84,11 +84,11 @@
                                 <th><h4>SharkFest Check-in</h4></th>
                             </tr>
                             <tr>
-                                <th>8:30am - 9:15am</th>
+                                <th>8:30am - 9:30am</th>
                                 <th><h4>Keynote: “Wireshark: Past, Present & Future” - <a href="bios/gerald-combs">Gerald Combs</a> & Friends <br>(Auditorium)</h4></th>
                             </tr>
                             <tr>
-                                <th>9:30am - 10:45am</th>
+                                <th>9:45am - 11:00am</th>
                                 <th><img src="img/littlefin.png"><img src="img/littlefin.png">
                                     <h4>01: In the Packet Trenches (Part 1)</h4>
                                     <p>Instructor: <a href="bios/hansang-bae">Hansang Bae</a></p>
@@ -262,8 +262,8 @@
                             <tr>
                                 <th>3:30pm - 4:45pm</th>
                                 <th><img src="img/littlefin.png"><img src="img/littlefin.png">
-                                    <h4>19: TBD</h4>
-                                    <p></p>
+                                    <h4>19: SSL/TLS Decryption: Uncovering Secrets</h4>
+                                    <p>Instructor: <a href="bios/peter-wu">Peter Wu</a></p>
                                 </th>
                             </tr>
                             <tr>
@@ -294,8 +294,8 @@
                             <tr>
                                 <th>10:15am - 11:30am</th>
                                 <th><img src="img/littlefin.png"><img src="img/littlefin.png">
-                                    <h4>14: SSL/TLS Decryption: Uncovering Secretsy</h4>
-                                    <p>Instructor: <a href="bios/peter-wu">Peter Wu</a></p>
+                                    <h4>14: Wireshark and Layer 2 Control Protocols</h4>
+                                    <p>Instructor: <a href="bios/werner-fischer">Werner Fischer</a></p>
                                 </th>
                             </tr>
                             <tr>
