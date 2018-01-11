@@ -30,13 +30,13 @@
 			    </tr>
 			  
 			    <tr>
-			      <th>Early Bird Registration<br>(Until Jan 15th, 2018)</th>
+			      <th>Early Bird Registration<br>(Until Feb 1st, 2018)</th>
 			      <td>$600</td>
 			      <td>$600</td>
 			      <td>$1200</td>
 			    </tr>
 			    <tr>
-			      <th>Standard Registration (After Jan 15th, 2018)<br></th>
+			      <th>Standard Registration (After Feb 1st, 2018)<br></th>
 			      <td>$888</td>
 			      <td>$600</td>
 			      <td>$1488</td>
@@ -132,7 +132,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">SharkFest Registration Fee</th>
-					      <th>$888 ($600 if registration is completed before January 16th, 2018)</th>
+					      <th>$888 ($600 if registration is completed before Feb 2st, 2018)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
@@ -201,8 +201,8 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Bundle w/ SharkFest</th>
-					      <th>$1,200 (ends Jan. 15th, 2018)<br>
-					      	$1,488 (after Jan. 15th, 2018)</th>
+					      <th>$1,200 (ends Feb. 1st, 2018)<br>
+					      	$1,488 (after Feb. 1st, 2018)</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">More Information</th>
