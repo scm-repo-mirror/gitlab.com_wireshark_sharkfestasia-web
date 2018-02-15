@@ -57,7 +57,7 @@
 					<h2>3</h2>
 				</div>
 				<div class="first-reason-text">
-					<p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2017"> Twitter</a> and <a href="https://www.facebook.com/SharkFest17/">Facebook</a>! </p>
+					<p><strong>Follow us</strong> on <a href="https://twitter.com/SharkFest_2018"> Twitter</a> and <a href="https://www.facebook.com/SharkFest18/">Facebook</a>! </p>
 				</div>
 			</div>
 		</div>
