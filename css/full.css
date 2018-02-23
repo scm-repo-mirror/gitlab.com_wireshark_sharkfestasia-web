@@ -95,6 +95,7 @@ li {color: #595959;}
 .blue-background1 h3, p {color: white; font-weight: 100; text-shadow: 1px 1px 2px black;}
 .blue-background1 h3 {margin-top: 0px;}
 .blue-background1 p {font-size: 17px; font-family: 'helvetica';}
+.blue-background1 a {color: #6dace3;}
 
 .blue-background2 {    background: #01498c;
     background: -webkit-linear-gradient(left,rgba(123, 144, 243, 0.98),rgb(0, 45, 56));
