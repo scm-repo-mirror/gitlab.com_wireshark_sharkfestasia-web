@@ -118,7 +118,7 @@ li {color: #595959;}
      position: relative; padding: 25px;}
 .about-background h3, p {color: #d6d6d6; font-weight: 100; text-shadow: 1px 1px 1px black;}
 .about-background h3 {margin-top: 0px;}
-.about-background p {font-size: 15px; font-family: 'helvetica';}
+.about-background p {font-size: 17px; font-family: 'helvetica';}
 
 
 @media (min-width: 1200px) {
