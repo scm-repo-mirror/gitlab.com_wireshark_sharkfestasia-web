@@ -190,8 +190,10 @@ li {color: #595959;}
     .blue-background h3 {font-size: 19px;}
     .blue-background1 h3 {font-size: 19px;}
     .blue-background2 h3 {font-size: 19px;}
+    .about-background h3 {font-size: 19px;}
 
     .blue-background p {font-size: 14px;}
+    .about-background p {font-size: 14px;}
     .blue-background1 p {font-size: 14px;}
     .blue-background2 p {font-size: 14px;}
     .sponsor-background h2 {font-size: 20px;}
@@ -236,6 +238,7 @@ li {color: #595959;}
 @media (max-width: 555px) {
    .textdec-none p {display: none;}
    .about-background p {display: none;}
+   .blue-background1 p {display: none;}
    .blue-background h3 {font-size: 15px; word-wrap: break-word;}
    .blue-background1 h3 {font-size: 15px; word-wrap: break-word;}
    .blue-background2 h3 {font-size: 15px; word-wrap: break-word;}
