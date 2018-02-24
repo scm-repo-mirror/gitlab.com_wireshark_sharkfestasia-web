@@ -75,7 +75,7 @@
                     </a>
                 </div>
                 <div class="col-xs-6 col-lg-6 fullcolumn about-background">
-                    <a class="textdec-none" href="agenda.php">
+                    <a class="textdec-none" href="https://sharkfestasia.wireshark.org/docs/SharkFest18ASIAAgenda.pdf">
                                 <h3>KNOW BEFORE YOU GO!</h3>
                                 <p>Plan your time at SharkFest’18 ASIA by reviewing the full conference schedule with session abstracts and instructor bios. </p>
                     </a>
