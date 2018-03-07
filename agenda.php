@@ -123,7 +123,7 @@
                                 </th>
                             </tr>
                             <tr>
-                                <th>6:00pm - 9:00pm</th>
+                                <th>6:00pm - 8:00pm</th>
                                 <th>
                                     <h4>Sponsor Technology Showcase Reception, Treasure Hunt & Dinner<br> (Atrium)</h4>
                                     
