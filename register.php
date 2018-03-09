@@ -199,10 +199,15 @@
 					      <th scope="row">Price</th>
 					      <th>$600 (includes a 1-year All Access Pass subscription)</th>
 					    </tr>
+
 					    <tr>
 					      <th scope="row">Bundle w/ SharkFest</th>
 					      <th>$1,200 (ends Feb. 1st, 2018)<br>
 					      	$1,488 (after Feb. 1st, 2018)</th>
+					    </tr>
+					    <tr>
+					      <th scope="row">Payment Methods</th>
+					      <th>Payment is by credit card. Payments via Wire Transfers will incur an additional $25 or €25 fee.</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">More Information</th>
