@@ -28,15 +28,15 @@
 			      <th>Wireshark U<span> Pre-Conference<br> Troubleshooting Course</span></th>
 			      <th>Both</th>
 			    </tr>
-			  
+			  <!--
 			    <tr>
 			      <th>Early Bird Registration<br>(Until Feb 1st, 2018)</th>
 			      <td>$600</td>
 			      <td>$600</td>
 			      <td>$1200</td>
-			    </tr>
+			    </tr> -->
 			    <tr>
-			      <th>Standard Registration (After Feb 1st, 2018)<br></th>
+			      <th>Standard Registration<br></th>
 			      <td>$888</td>
 			      <td>$600</td>
 			      <td>$1488</td>
@@ -136,7 +136,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
-					      <th>Payment for SharkFest is by credit card.</th>
+					      <th>Payment for SharkFest is by credit card. Payments via Wire Transfers will incur an additional $25 or €25 fee.</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Available SharkFest Discounts*</th>
