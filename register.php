@@ -207,7 +207,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Payment Methods</th>
-					      <th>Payment is by credit card. Payments via Wire Transfers will incur an additional $25 or €25 fee.</th>
+					      <th>Payment is by credit card. Payments via Wire Transfers will incur an additional $25 fee.</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">More Information</th>
