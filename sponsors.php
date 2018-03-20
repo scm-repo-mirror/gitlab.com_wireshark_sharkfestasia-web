@@ -41,6 +41,14 @@
                     </a>
                     <p><strong>  PROFITAP</strong> designs and manufactures network visibility solutions for the security, forensics, deep packet capture, and network performance monitoring sectors. PROFITAP's extensive portfolio of copper and fiber TAPs, packet brokers, and field service troubleshooters, offers tailored solutions for network visibility and monitoring. With the release of the award-winning ProfiShark series, PROFITAP is providing a perfect packet capture solution for network analysis with Wireshark. Visit <a href="http://www.profitap.com">www.profitap.com</a> for more information.</p>
                 </div>
+
+            <h2><u>Group Packet Challenge Sponsor</u></h2>
+                <div class="col-lg-12">
+                    <a target="_blank" href="https://www.endace.com/">
+                        <img src="img/sponsors/endace_big.png">
+                    </a>
+                    <p><strong>Endace's</strong> 100% accurate, Network History Recording and Playback provides definitive, packet-level evidence for investigating cybersecurity threats, quantifying data breaches and troubleshooting network or application performance problems. Playback integrates with commercial, open-source or custom analytics applications to streamline and automate issue investigation. Network History can be played back through hosted or external analytics solutions for automated, back-in-time investigations. Global customers include banks, hospitals, telcos, broadcasters, retailers, web giants, governments and military.</p> <br>
+                </div>
             <h2 style=""><u>Honorary Sponsor</u></h2>
                 <div class="col-lg-12 clear-both">
                     <a target="_blank" href="http://www.lovemytool.com/">
