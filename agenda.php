@@ -247,8 +247,8 @@
                             </tr>
                             <tr>
                                 <th>11:45am - 1:00pm</th>
-                                <th><img src="img/littlefin.png"><img src="img/littlefin.png">
-                                    <h4>15: LTE Troubleshooting</h4>
+                                <th><img src="img/littlefin.png">
+                                    <h4>15: LTE Explained... The Other Protocols</h4>
                                     <p>Instructor: <a href="">Mark Stout</a></p>
                                 </th>
                             </tr>
