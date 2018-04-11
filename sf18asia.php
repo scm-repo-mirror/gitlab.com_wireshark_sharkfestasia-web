@@ -127,7 +127,7 @@
                          <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/6Yf1f3_YBnw" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:37)</li>
                         </ul> -->
-                        <li>17: <a href="#"> The Packet Doctors are In!</a>by Drs: Hansang Bae, Phill Shade, Sake Blok</li>
+                        <li>17: <a href="#"> The Packet Doctors are In! </a>by Drs: Hansang Bae, Phill Shade, Sake Blok</li>
                         
                        
                         <li>18: <a href="assets/presentations18/18.pptx"> Understanding Throughput & TCP Windows: factors that can limit TCP throughput performance</a> by Kary Rogers</li>
