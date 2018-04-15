@@ -50,9 +50,9 @@
                         </p> -->
                             
                         <h2 class="post-title2"><strong>Keynote Presentation</strong></h2>
-                         <!--<div class="responsive-iframe">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/oqxw3ePtZTM" frameborder="0" allowfullscreen></iframe>
-                        </div>-->
+                         <div class="responsive-iframe">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/HiofIifbitQ" frameborder="0" allowfullscreen></iframe>
+                        </div>
                         <p><strong>Wireshark: Past, Present & Future</strong><br/>
                         Gerald Combs<br><br>
                         Video coming soon!</p>
@@ -97,32 +97,36 @@
                         <li>08: <a href="assets/presentations18/08.pdf">  TCP SACK Overview and Impact on Performance</a> by John Pittle</li>
                         
                         <li>09: <a href="assets/presentations18/09.pptx"> Using Wireshark to Solve Real Problems for Real People: Step-by-Step Case Studies in Packet Analysis </a>by Kary Rogers</li>
+                        <ul>
+                        <li class="presVideo"><a href="https://youtu.be/TLjEYPFZCf8" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:10:38)</li>
+                        </ul> 
+                        
                         <li>10: <a href="#"> Augmenting Packet Capture with Contextual Meta-Data: the what, why and how </a>by Dr. Stephen Donnelly</li>
                        
-                        <!-- <ul>
-                        <li class="presVideo"><a href="https://youtu.be/4jZw3kFQ0jI?list=PLz_ZpPUgiXqNzojkgOSULR7RK8X7vdID-" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:18:28)</li>
-                        </ul> -->
+                         <ul>
+                        <li class="presVideo"><a href="https://youtu.be/WcVS6AZyDng" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (57:06)</li>
+                        </ul> 
                         
 
                         </ul>
 
                         <h2 class="post-title2"><strong>Wednesday Classes</strong></h2>
                         <ul style="list-style:none;">
-                        <li>11: <a href="assets/presentations18/11.pdf">Wireshark CLI Tools and Scripting </a>by Sake Blok</li>
+                        <li>11: <a href="#">Wireshark CLI Tools and Scripting </a>by Sake Blok</li>
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/HTtVHxIh6ww" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:19:03)</li>
                         </ul>-->
 
                         <li>12: <a href="assets/presentations18/12.pdf">Filter Maniacs: Tips & Techniques for Wireshark display & winpcap/libpcap capture filters</a> by Megumi Takeshita</li>
                         <li> 13:<a href="assets/presentations18/13.pptx"> Designing a Packet Capture Strategy...and how it fits into an overall performance visibility strategy</a> by John Pittle</li>
-                         <!--<ul>
-                        <li class="presVideo"><a href="https://youtu.be/YnYAJSM-Jms" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:37)</li>
-                        </ul>--> 
+                        <ul>
+                        <li class="presVideo"><a href="https://youtu.be/sKO0IVgjOTk" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:17:42)</li>
+                        </ul>
                         <li>14: <a href="assets/presentations18/14.pdf"> Wireshark and Layer 2 Control Protocols</a> by Werner Fischer</li>
                         <li>15: <a href="#">LTE Explained... The Other Protocols</a> by Mark Stout</li> 
-                        <!--<ul>
-                        <li class="presVideo"><a href="https://youtu.be/pb1yb1eUlgY" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:09:00)</li>
-                        </ul> -->
+                        <ul>
+                        <li class="presVideo"><a href="https://youtu.be/zPZgeCRyz9c" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (58:21)</li>
+                        </ul> 
                         <li>16: <a href="assets/presentations18/16.pptx"> extcap – Packet Capture beyond libpcap/winpcap: Bluetooth Sniffing, Android Dumping & other Fun Stuff! </a> by Roland Knall</li> 
                          <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/6Yf1f3_YBnw" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:37)</li>
@@ -131,6 +135,10 @@
                         
                        
                         <li>18: <a href="assets/presentations18/18.pptx"> Understanding Throughput & TCP Windows: factors that can limit TCP throughput performance</a> by Kary Rogers</li>
+                        <ul>
+                        <li class="presVideo"><a href="https://youtu.be/ZxSi4M941Bs" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (59:40)</li>
+                        </ul>
+
                         <li>19: <a href="assets/presentations18/19.pdf" title="Presentation slides" target="_blank">SSL/TLS Decryption: Uncovering Secrets </a> by Peter Wu</li>
                          <ul>
                         <li class="presVideo"><a href="https://youtu.be/bwJEBwgoeBg" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:28)</li>
