@@ -86,9 +86,9 @@
                         <li class="presVideo"><a href="https://youtu.be/15wDU3Wx1h0" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:02:21)</li>
                         </ul>-->
                         <li>06: <a href="assets/presentations18/06.pptx"> Developer Bytes Lightning Talks</a> by Wireshark Core Developers</li>
-                        <!--<ul>
-                            <li class="presVideo"><a href="https://youtu.be/7800vK1FAh0" target="_blank">Presentation Video</a> (1:04:26)</li>
-                        </ul>-->
+                        <ul>
+                            <li class="presVideo"><a href="https://youtu.be/gBMMGHVfMGE" target="_blank">Presentation Video</a> (1:07:00)</li>
+                        </ul>
                         <li>07: <a href="#"> Sneaking in by the Back Door: Hacking the non-standard layers with Wireshark - Part 2</a> by Phill Shade </a> by Chris Greer</li>
                         
                         <!--<ul>
@@ -128,9 +128,9 @@
                         <li class="presVideo"><a href="https://youtu.be/zPZgeCRyz9c" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (58:21)</li>
                         </ul> 
                         <li>16: <a href="assets/presentations18/16.pptx"> extcap – Packet Capture beyond libpcap/winpcap: Bluetooth Sniffing, Android Dumping & other Fun Stuff! </a> by Roland Knall</li> 
-                         <!--<ul>
-                        <li class="presVideo"><a href="https://youtu.be/6Yf1f3_YBnw" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:16:37)</li>
-                        </ul> -->
+                         <ul>
+                        <li class="presVideo"><a href="https://youtu.be/6opeMOl7uJo" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (46:26)</li>
+                        </ul> 
                         <li>17: <a href="#"> The Packet Doctors are In! </a>by Drs: Hansang Bae, Phill Shade, Sake Blok</li>
                         
                        
