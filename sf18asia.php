@@ -143,7 +143,7 @@
                          <ul>
                         <li class="presVideo"><a href="https://youtu.be/bwJEBwgoeBg" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:28)</li>
                         </ul> 
-                        <li>20: <a href="assets/presentations18/20.pdf" title="Presentation slides" target="_blank">How Did They Do That? Network Forensic Case Studies </a> by Phill Shade</li>                       
+                        <li>20: <a href="#" title="Presentation slides" target="_blank">How Did They Do That? Network Forensic Case Studies </a> by Phill Shade</li>                       
 
                       </ul>
 
