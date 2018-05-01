@@ -112,7 +112,7 @@
 
                         <h2 class="post-title2"><strong>Wednesday Classes</strong></h2>
                         <ul style="list-style:none;">
-                        <li>11: <a href="#">Wireshark CLI Tools and Scripting </a>by Sake Blok</li>
+                        <li>11: <a href="assets/presentations18/11.pdf">Wireshark CLI Tools and Scripting </a>by Sake Blok</li>
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/HTtVHxIh6ww" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:19:03)</li>
                         </ul>-->
