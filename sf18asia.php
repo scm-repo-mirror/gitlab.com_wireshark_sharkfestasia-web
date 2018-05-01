@@ -51,7 +51,7 @@
                             
                         <h2 class="post-title2"><strong>Keynote Presentation</strong></h2>
                          <div class="responsive-iframe">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/HiofIifbitQ" frameborder="0" allowfullscreen></iframe>
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/IZ0kmvQL5JM" frameborder="0" allowfullscreen></iframe>
                         </div>
                         <p><strong>Wireshark: Past, Present & Future</strong><br/>
                         Gerald Combs<br><br>
@@ -89,7 +89,7 @@
                         <ul>
                             <li class="presVideo"><a href="https://youtu.be/gBMMGHVfMGE" target="_blank">Presentation Video</a> (1:07:00)</li>
                         </ul>
-                        <li>07: <a href="#"> Sneaking in by the Back Door: Hacking the non-standard layers with Wireshark - Part 2</a> by Phill Shade </a> by Chris Greer</li>
+                        <li>07: <a href="#"> Sneaking in by the Back Door: Hacking the non-standard layers with Wireshark - Part 2</a> by Phill Shade</li>
                         
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/o53DFI_Y3QQ"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:14:06)</li>
@@ -143,7 +143,7 @@
                          <ul>
                         <li class="presVideo"><a href="https://youtu.be/bwJEBwgoeBg" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:28)</li>
                         </ul> 
-                        <li>20: <a href="#" title="Presentation slides" target="_blank">How Did They Do That? Network Forensic Case Studies </a> by Phill Shade</li>                       
+                        <li>20: <a href="#" title="Presentation slides">How Did They Do That? Network Forensic Case Studies </a> by Phill Shade</li>                       
 
                       </ul>
 
