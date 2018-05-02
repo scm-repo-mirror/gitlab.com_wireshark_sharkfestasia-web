@@ -76,12 +76,12 @@
                         </ul>-->
                         <ul>
                         </ul>
-                        <li>04: <a href="#"> Wireshark Saves the Day! A Beginner’s Guide to Packet Analysis</a> by Maher Adib</li>
+                        <li>04: <a href="assets/presentations18/04.pdf"> Wireshark Saves the Day! A Beginner’s Guide to Packet Analysis</a> by Maher Adib</li>
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/UOvs0e5df8U" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:14:11)</li>
                         </ul>-->
           
-                        <li>05: <a href="#"> Sneaking in by the Back Door: Hacking the non-standard layers with Wireshark - Part 1</a> by Phill Shade</li>
+                        <li>05: <a href="assets/presentations18/05.pdf"> Sneaking in by the Back Door: Hacking the non-standard layers with Wireshark - Part 1</a> by Phill Shade</li>
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/15wDU3Wx1h0" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:02:21)</li>
                         </ul>-->
@@ -112,7 +112,7 @@
 
                         <h2 class="post-title2"><strong>Wednesday Classes</strong></h2>
                         <ul style="list-style:none;">
-                        <li>11: <a href="assets/presentations18/11.pdf">Wireshark CLI Tools and Scripting </a>by Sake Blok</li>
+                        <li>11: <a href="assets/presentations18/11.pdf">Wireshark CLI Tools and Scripting</a>by Sake Blok</li>
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/HTtVHxIh6ww" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:19:03)</li>
                         </ul>-->
@@ -143,7 +143,7 @@
                          <ul>
                         <li class="presVideo"><a href="https://youtu.be/bwJEBwgoeBg" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:06:28)</li>
                         </ul> 
-                        <li>20: <a href="#" title="Presentation slides">How Did They Do That? Network Forensic Case Studies </a> by Phill Shade</li>                       
+                        <li>20: <a href="assets/presentations18/20.pdf" title="Presentation slides">How Did They Do That? Network Forensic Case Studies </a> by Phill Shade</li>                       
 
                       </ul>
 
