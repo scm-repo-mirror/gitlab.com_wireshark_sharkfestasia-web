@@ -94,7 +94,7 @@
                         <!--<ul>
                         <li class="presVideo"><a href="https://youtu.be/o53DFI_Y3QQ"     title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:14:06)</li>
                         </ul> -->
-                        <li>08: <a href="assets/presentations18/08.pdf">  TCP SACK Overview and Impact on Performance</a> by John Pittle</li>
+                        <li>08: <a href="assets/presentations18/08.zip">  TCP SACK Overview and Impact on Performance</a> by John Pittle</li>
                         
                         <li>09: <a href="assets/presentations18/09.pptx"> Using Wireshark to Solve Real Problems for Real People: Step-by-Step Case Studies in Packet Analysis </a>by Kary Rogers</li>
                         <ul>
@@ -118,7 +118,7 @@
                         </ul>-->
 
                         <li>12: <a href="assets/presentations18/12.pdf">Filter Maniacs: Tips & Techniques for Wireshark display & winpcap/libpcap capture filters</a> by Megumi Takeshita</li>
-                        <li> 13:<a href="assets/presentations18/13.pptx"> Designing a Packet Capture Strategy...and how it fits into an overall performance visibility strategy</a> by John Pittle</li>
+                        <li> 13:<a href="assets/presentations18/13.zip"> Designing a Packet Capture Strategy...and how it fits into an overall performance visibility strategy</a> by John Pittle</li>
                         <ul>
                         <li class="presVideo"><a href="https://youtu.be/sKO0IVgjOTk" title="Presentation video on YouTube" target="_blank">Presentation Video</a> (1:17:42)</li>
                         </ul>
