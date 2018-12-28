@@ -9,7 +9,7 @@
         <p class="">
         	<a href="http://www.riverbed.com/us/">© Riverbed Technology</a> — <a href="https://www.riverbed.com/legal/privacy-policy.html">Privacy Policy</a> | <a href="http://www.riverbed.com/us/legal_notices.php">Legal Notices</a> | <a href="mailto: sharkfest@riverbed.com">Contact Us</a> | <a href="mailto: sharkfest@riverbed.com">Registration Assistance</a>
         </p>
-        
+
     </div>
 </footer>
 
@@ -21,6 +21,17 @@
     <script src="js/lightbox.min.js"></script>
     <script src="js/custom.js"></script>
     <script src="js/countdown.js"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-605389-10"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-605389-10');
+</script>
+
 </body>
 
 </html>
