@@ -2,7 +2,7 @@
      <div class="container">
      	<ul class="footer-social">
 	        <li><a target="_blank" href="https://www.facebook.com/SHARKFEST-Wireshark-Network-Analysis-Conference-51502216870/"><img src="img/socialmedia/facebook.jpg"></a></li>
-	        <li><a target="_blank" href="https://twitter.com/SharkFest_2018"><img src="/img/socialmedia/twitter.jpg"></a></li>
+	        <li><a target="_blank" href="https://twitter.com/SharkFest_2019"><img src="/img/socialmedia/twitter.jpg"></a></li>
 	        <li><a target="_blank" href="https://www.linkedin.com/groups/1802965"><img src="/img/socialmedia/linkedin.jpg"></a></li>
 	        <li><a target="_blank" href="https://www.youtube.com/user/SharkFest2015"><img src="/img/socialmedia/youtube.jpg"></a></li>
         </ul>
