@@ -1,0 +1,13 @@
+stages:
+  - build
+
+deploy_to_staging:
+  stage: build
+  script:
+    - curl --silent --show-error --header "X-Webhook-Token:$WEBHOOK_TOKEN" https://staging.sharkfestasia.wireshark.org/hooks/deploy-to-staging
+
+deploy_to_production:
+  stage: build
+  when: manual
+  script:
+    - curl --silent --show-error --header "X-Webhook-Token:$WEBHOOK_TOKEN" https://staging.sharkfestasia.wireshark.org/hooks/deploy-to-production
