@@ -9,9 +9,9 @@ Changes are automatically deployed to staging.sharkfestasia.wireshark.org and mu
 Staging deployment is done via the “deploy_to_staging” job, which is run automatically each time a change is pushed to the “main” branch.
 Deployment takes about 30 seconds.
 
-You can re-run the job manually via the [pipelines](https://gitlab.com/wireshark/sharkfestasia/-/pipelines) or [jobs](https://gitlab.com/wireshark/sharkfestasia/-/jobs) pages.
+You can re-run the job manually via the [pipelines](https://gitlab.com/wireshark/sharkfestasia-web/-/pipelines) or [jobs](https://gitlab.com/wireshark/sharkfestasia-web/-/jobs) pages.
 
 ## Deploying To Production
 
 Production deployment is done via the “deploy_to_production” job.
-It must be run manually via the [pipelines](https://gitlab.com/wireshark/sharkfestasia/-/pipelines) or [jobs](https://gitlab.com/wireshark/sharkfestasia/-/jobs) pages.
+It must be run manually via the [pipelines](https://gitlab.com/wireshark/sharkfestasia-web/-/pipelines) or [jobs](https://gitlab.com/wireshark/sharkfestasia-web/-/jobs) pages.
