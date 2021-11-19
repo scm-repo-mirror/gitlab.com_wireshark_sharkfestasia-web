@@ -6,9 +6,11 @@
 	        <li><a target="_blank" href="https://www.linkedin.com/groups/1802965"><img src="/img/socialmedia/linkedin.jpg"></a></li>
 	        <li><a target="_blank" href="https://www.youtube.com/user/SharkFest2015"><img src="/img/socialmedia/youtube.jpg"></a></li>
         </ul>
+<!--
         <p class="">
         	<a href="http://www.riverbed.com/us/">© Riverbed Technology</a> — <a href="https://www.riverbed.com/legal/privacy-policy.html">Privacy Policy</a> | <a href="http://www.riverbed.com/us/legal_notices.php">Legal Notices</a> | <a href="mailto: sharkfest@riverbed.com">Contact Us</a> | <a href="mailto: sharkfest@riverbed.com">Registration Assistance</a>
         </p>
+-->
         
     </div>
 </footer>
