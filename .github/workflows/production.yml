@@ -9,12 +9,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Trigger deploy-to-production
+        env:
+          WEBHOOK_TOKEN: ${{ secrets.WEBHOOK_TOKEN }}
         run: curl --silent --show-error --header "X-Webhook-Token:$WEBHOOK_TOKEN" https://staging.sharkfestasia.wireshark.org/hooks/deploy-to-production
   purge_cloudflare_cache:
     name: Purge CloudFlare Cache
     runs-on: ubuntu-latest
     steps:
       - name: Trigger purge
+        env:
+          CLOUDFLARE_PURGE_TOKEN: ${{ secrets.CLOUDFLARE_PURGE_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
         run:
           curl
             --silent
