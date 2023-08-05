@@ -1,0 +1,19 @@
+name: Production
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy_to_production:
+    name: Deploy to Production
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger deploy-to-production
+        run: curl --silent --show-error --header "X-Webhook-Token:$WEBHOOK_TOKEN" https://staging.sharkfestasia.wireshark.org/hooks/deploy-to-production
+  purge_cloudflare_cache:
+    name: Purge CloudFlare Cache
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger purge
+        run: >-
+          curl --silent --show-error --fail-with-body --request GET "https://api.cloudflare.com/client/v4/user/tokens/verify" --header "Authorization: Bearer $CLOUDFLARE_PURGE_TOKEN" --header "Content-Type: application/json"
