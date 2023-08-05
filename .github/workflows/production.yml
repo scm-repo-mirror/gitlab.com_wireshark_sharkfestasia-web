@@ -15,5 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Trigger purge
-        run: >-
-          curl --silent --show-error --fail-with-body --request GET "https://api.cloudflare.com/client/v4/user/tokens/verify" --header "Authorization: Bearer $CLOUDFLARE_PURGE_TOKEN" --header "Content-Type: application/json"
+        run:
+          curl
+            --silent
+            --show-error
+            --fail-with-body
+            --request POST
+            --header "Authorization:Bearer $CLOUDFLARE_PURGE_TOKEN"
+            --header "Content-Type:application/json"
+            --data '{"purge_everything":true}'
+            "https://api.cloudflare.com/client/v4/zones/$CLOUDFLARE_ZONE_ID/purge_cache"
